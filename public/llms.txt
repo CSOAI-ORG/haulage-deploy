@@ -60,10 +60,6 @@ pip install meok-<name>-mcp
 
 ## Pricing
 - Free MIT self-host
-- Starter £29-£199/mo (single MCP + signed attestations)
-- Pro £79-£499/mo (full vertical + multi-user)
-- Fleet £499-£2,999/mo (multi-domain + audit export + SLA)
-- Earned Recognition £1,499/mo (DVSA ER data feed + named CSM)
 
 ## Channel partnerships sought
 RHA, CPA, ALLMI, BVRLA, NAMA, SURVIVE, LEEA, ATA, IRU, FIATA, NHVR.
